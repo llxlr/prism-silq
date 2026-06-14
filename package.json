@@ -1,0 +1,35 @@
+{
+  "name": "prism-silq",
+  "version": "1.0.0",
+  "description": "Prism.js language plugin for the Silq quantum programming language",
+  "license": "MIT",
+  "keywords": [
+    "prism",
+    "prismjs",
+    "prism-plugin",
+    "silq",
+    "quantum",
+    "quantum-computing",
+    "syntax-highlighting",
+    "highlight",
+    "language"
+  ],
+  "homepage": "https://github.com/llxlr/prism-silq#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llxlr/prism-silq.git"
+  },
+  "bugs": {
+    "url": "https://github.com/llxlr/prism-silq/issues"
+  },
+  "main": "src/prism-silq.js",
+  "files": [
+    "src/"
+  ],
+  "peerDependencies": {
+    "prismjs": ">=1.0.0"
+  },
+  "engines": {
+    "node": ">=4.0.0"
+  }
+}
